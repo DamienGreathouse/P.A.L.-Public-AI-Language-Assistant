@@ -1,6 +1,6 @@
 # P.A.L. Public AI Language Assistant
 
-Deliver a lightweight, self-hostable, privacy-first language model stack that any community, small business, or individual can run locally and keep 100% of the data on their own hardware.
+Deliver a lightweight, self-hostable, privacy-first language model stack that any community, small business, or individual can run locally and keep 100% of the data on their own hardware. Currently built around a DGX Spark, the docker-compose.yml file can be adjusted to easily work on other hardware or cloud providers.
 
 ![P.A.L. Public AI Language Assistant.](https://github.com/DamienGreathouse/P.A.L.-Public-AI-Language-Assistant/blob/cb54c75dcdca627c6efd234d498cedc719ba73ae/Assests/Public-AI-Language-Assistant.png)
 
